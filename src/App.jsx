@@ -111,12 +111,6 @@ const App = () => {
       </div>
       <ChromeDinoGame className="gameCanvas" />
       <div className="banner">
-        <h1>
-          Made with ❤️ by{" "}
-          <a href="https://www.linkedin.com/in/adarrrrsh/">
-            Adarsh Pratap Singh
-          </a>
-        </h1>
       </div>
     </>
   );
